@@ -1,0 +1,165 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[ovo]]></title><description><![CDATA[Obsidian digital garden]]></description><link>https://hhhhhyx142857.github.io/Obsidian/</link><image><url>./https://hhhhhyx142857.github.io/Obsidian/site-lib/media/favicon.png</url><title>ovo</title><link>https://hhhhhyx142857.github.io/Obsidian/</link></image><generator>Webpage HTML Export plugin for Obsidian</generator><lastBuildDate>Fri, 05 Sep 2025 13:18:19 GMT</lastBuildDate><atom:link href="./https://hhhhhyx142857.github.io/Obsidian/site-lib/rss.xml" rel="self" type="application/rss+xml"/><pubDate>Fri, 05 Sep 2025 13:18:11 GMT</pubDate><copyright><![CDATA[hyx]]></copyright><ttl>60</ttl><dc:creator>hyx</dc:creator><item><title><![CDATA[5.4 direct products]]></title><description><![CDATA[在接下来的部分我们使用以下记号 <a href="./https://hhhhhyx142857.github.io/Obsidian?query=tag:定义" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#定义">#定义</a> 这是一种衡量和差距的工具，称为交换子（commutator）
+而上面的称为交换子子群(commutator subgroup)Proposition 7: Properties of Commutators and the Derived Subgroup
+Let be a group, let and let . Then (in particular, if and only if ). if and only if . for any automorphism of , char and is abelian.
+即自同构交换子依旧为交换子（我们熟悉很多自同构） is the largest abelian quotient of in the sense that if and is abelian, then . Conversely, if , then and is abelian. <br>
+If is any homomorphism of into an abelian group , then factors through i.e., and the following diagram commutes.
+<img alt="屏幕截图 2025-09-05 173647.png" src="./https://hhhhhyx142857.github.io/Obsidian/picture/屏幕截图-2025-09-05-173647.png" target="_self"> 并不一定要算出所有commutator，才能推出，我们可以使用性质四来往小逼近commutator subgroup的范围，也可以只找出一些commutator和他们的生成群往大逼近
+对交换子使用conjugation（常见自同构）依然为交换子
+Proposition 8: Product of Subgroups
+Let and be subgroups of the group . The number of distinct ways of writing each element of the set in the form , for some and is . In particular, if , then each element of can be written uniquely as a product , for some and . 这是简单的，只需要考虑的解的个数就好了。Theorem 9: Internal Direct Product
+Suppose is a group with subgroups and such that and are normal in , and . Then .<br>
+<a href="./https://hhhhhyx142857.github.io/Obsidian?query=tag:定义" class="tag is-unresolved" target="_self" rel="noopener nofollow" data-href="#定义">#定义</a>
+此时称为the internal direct product of and （内部直积）而称为the external direct product of and （外部直积）.虽然群上是同构的，他们的视角和构造方式完全不同
+<br>自然地，由且(由<a data-tooltip-position="top" aria-label="5.4 direct products > ^6dfbf4" data-href="5.4 direct products#^6dfbf4" href="./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/05-direct-and-semidirect-products-and-abelian-groups/5.4-direct-products.html#^6dfbf4" class="internal-link" target="_self" rel="noopener nofollow">5.4 prop7.(2)</a>），知
+即与的元素交换，.证毕
+在这里与 ，一个是群内部的新结构，一个是构造出来的新群，可以理解为把外部直积的新群联系到某个已知群的子群的手段（进行直积的拆解），也是本章的重要内容。]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/05-direct-and-semidirect-products-and-abelian-groups/5.4-direct-products.html</link><guid isPermaLink="false">math/abstract algebra/group theory/05 Direct and Semidirect Products and Abelian Groups/5.4 direct products.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Fri, 05 Sep 2025 12:02:50 GMT</pubDate><enclosure url="./https://hhhhhyx142857.github.io/Obsidian" length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src="./https://hhhhhyx142857.github.io/Obsidian"&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[Isomorphisms]]></title><description><![CDATA[Proposition: Index Multiplication
+Let , then .
+Proposition: First Isomorphism Theorem
+If is a homomorphism of groups, then and
+.
+Proposition: Second Isomorphism Theorem
+Let be a group, let and be subgroups of and assume .
+Then is a subgroup of , , and
+.
+Proposition: Third Isomorphism Theorem
+Let be a group and let and be normal subgroups of with . Then and .
+Proposition: Lattice Isomorphism Theorem
+Let be a group and let be a normal subgroup of . Then there is a bijection from the set of subgroups of which contain onto the set of subgroups of . In particular, every subgroup of is of the form for some subgroup of containing (namely, its preimage in under the natural projection homomorphism from to ).This bijection has the following properties: for all with and , if and only if ,
+if , then ,
+,
+, and if and only if . ]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/01-03-quotient-,homomorphism/isomorphisms.html</link><guid isPermaLink="false">math/abstract algebra/group theory/01-03 quotient ,homomorphism/Isomorphisms.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Fri, 05 Sep 2025 10:58:05 GMT</pubDate></item><item><title><![CDATA[屏幕截图 2025-09-05 173647]]></title><description><![CDATA[<img src="./https://hhhhhyx142857.github.io/Obsidian/picture/屏幕截图-2025-09-05-173647.png" target="_self">]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/picture/屏幕截图-2025-09-05-173647.html</link><guid isPermaLink="false">picture/屏幕截图 2025-09-05 173647.png</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Fri, 05 Sep 2025 09:37:18 GMT</pubDate><enclosure url="./https://hhhhhyx142857.github.io/Obsidian" length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src="./https://hhhhhyx142857.github.io/Obsidian"&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[4.4 The Class Equation]]></title><description><![CDATA[Proposition: Group Action Equivalence Relation
+Let be a group acting on the nonempty set . The relation on defined by if and only if for some is an equivalence relation. For each , the number of elements in the equivalence class containing is , the index of the stabilizer of .
+Proof
+Equivalence Relation: Reflexive: for all (by axiom 2 of group actions), so .
+Symmetric: If , then for some . Then , so .
+Transitive: If and , then and for some . Then , so . Size of Equivalence Class:
+Let be the equivalence class of . Define a map: by . Well-defined and Injective: if and only if if and only if .
+Surjective: For any coset , .
+Thus is a bijection, so . Proposition: The Class Equation
+Let be a finite group and let be representatives of the distinct conjugacy classes of not contained in the center . Then
+.
+Proposition: Normalizer/Centralizer Embedding
+If is a subgroup of , then is isomorphic to a subgroup of .
+]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/04-group-action/4.4-the-class-equation.html</link><guid isPermaLink="false">math/abstract algebra/group theory/04 group action/4.4 The Class Equation.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Fri, 05 Sep 2025 09:19:47 GMT</pubDate></item><item><title><![CDATA[Jordan-Holder Theorem]]></title><description><![CDATA[Proposition: Jordan-Hölder Theorem
+Let be a finite group with . Then has a composition series and
+The composition factors in a composition series are unique, namely, if and are two composition series for , then and there is some permutation of such that Proof Sketch (Inductive Argument)
+Base Case (Lemma): If , the proposition holds. Assume . Let be the smallest index such that .
+Argue that or (otherwise contradicts the simplicity of ).
+Case analysis on : If , then and , leading to , forcing and establishing the bijection.
+If , then , again forcing . Inductive Step (Lemma): If the proposition holds for series where , then it holds for . Assume and . Define .
+Case 1: . Then , and the result follows by applying the inductive hypothesis to the truncated series (length ).
+Case 2: . Then and , .
+Refine both series through . By the inductive hypothesis (applicable since the lengths of the series from to , to , and to are all ), the multiplicities and isomorphisms of factors are preserved.
+This allows constructing a bijection between the factors of the original series and via the refined series through the intersection . ]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/01-03-quotient-,homomorphism/jordan-holder-theorem.html</link><guid isPermaLink="false">math/abstract algebra/group theory/01-03 quotient ,homomorphism/Jordan-Holder Theorem.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Fri, 05 Sep 2025 09:15:51 GMT</pubDate></item><item><title><![CDATA[Markdown]]></title><description><![CDATA[ ]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/markdown-cheatingsheet/markdown.html</link><guid isPermaLink="false">markdown cheatingsheet/Markdown.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Fri, 05 Sep 2025 09:01:05 GMT</pubDate></item><item><title><![CDATA[4.e1 Cauchy's theorem]]></title><description><![CDATA[Cauchy‘s theorem If is a finite group and is a prime number dividing the order of , then contains an element of order .
+i.e., has a subgroup of order .
+]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/04-group-action/4.e1-cauchy's-theorem.html</link><guid isPermaLink="false">math/abstract algebra/group theory/04 group action/4.e1 Cauchy's theorem.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Fri, 05 Sep 2025 08:00:03 GMT</pubDate></item><item><title><![CDATA[4.6 SIMPLICITY]]></title><description><![CDATA[Theorem 24. is simple for all .
+steps:
+if is a simple subgroup of , we know Hence and for all and , either or .
+Thus every permutation doesn't fix any element.
+Using conjugacy to create two different permutation that permute a fixed element to the same element，it create a contradiction with step 1.
+It's easy and just consider that has a cycle more than 3 or all cycle are 2-cycle.
+as for infinity if there exists a chain of subgroups such that and each is simple, then is simple. ]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/04-group-action/4.6-simplicity.html</link><guid isPermaLink="false">math/abstract algebra/group theory/04 group action/4.6 SIMPLICITY.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Fri, 05 Sep 2025 07:59:45 GMT</pubDate></item><item><title><![CDATA[5.1-3 直积]]></title><description><![CDATA[Definition（Direct Product）
+Let be any nonempty index set and let be a group for each . The direct product of the groups is the set (the Cartesian product of the 's) with a binary operation defined as follows: if and are elements of , then their product in is given by$$
+\left( \prod{i \in I} a_i \right) \left( \prod{i \in I} bi \right) = \prod{i \in I} (a_i \star_i b_i)
+G \cong \mathbb{Z}^t \times Z{m_1} \times Z{m2} \times \cdots \times Z{mu},
+$$ where and satisfy (a) and (b) (i.e., , for all and $m{i+1} \mid m_i$ for ), then , and for all .
+Definition. The integer in Theorem 3 is called the free rank or Betti number of and the integers are called the invariant factors of . The description of in Theorem 3(1) is called the invariant factor decomposition of . Definition
+Free means 这是主理想整环上有限生成模的结构定理的直接推论
+Semidirect products
+设 和 为群，且存在同态 。则半直积 定义为：
+1.集合结构：.
+2.群运算：.
+3.单位元：.
+4.逆元：.
+其中 作用在 上记为 。
+]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/05-direct-and-semidirect-products-and-abelian-groups/5.1-3-直积.html</link><guid isPermaLink="false">math/abstract algebra/group theory/05 Direct and Semidirect Products and Abelian Groups/5.1-3 直积.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Fri, 05 Sep 2025 07:59:14 GMT</pubDate></item><item><title><![CDATA[4.5 Sylow's theorem]]></title><description><![CDATA[Theorem 18 (Sylow's Theorem)<a rel="noopener nofollow" class="external-link is-unresolved" href="" target="_self"></a>
+Let be a group of order , where is a prime not dividing .
+(1) Sylow -subgroups of exist, i.e., .
+(2) If is a Sylow -subgroup of and is any -subgroup of , then there exists such that , i.e., is contained in some conjugate of . In particular, any two Sylow -subgroups of are conjugate in .
+(3) The number of Sylow -subgroups of is of the form , i.e., . Further, is the index in of the normalizer for any Sylow -subgroup , hence . 考虑在里面可由共轭到达的所有群，这些群的集合记为 考虑在该群下的作用（conjugation），把S分成了若干共轭类
+不妨设的一个代表元恰好是，则
+Tip
+Let . If is any p-subgroup of , then . 如果，意味着 ，最后与矛盾. 运用数学归纳法，如果的中心被p整除，考虑陪集即可，反之，如果不被p整除，我们能找到一个conjugacy class，个数大于一且不被整除，意味着找到了一个比小且p的幂次相同的群，证毕
+把取成某个用上面的步骤即可
+Corollary 20.
+Let be a Sylow -subgroup of . Then the following are equivalent: is the unique Sylow -subgroup of , i.e., . is normal in . is characteristic in .
+All subgroups generated by elements of -power order are -groups, i.e., if is any subset of such that is a power of for all , then is a -group. Sylow定理可以与素数阶元素的计数结合使用来产生正规子群。<br>
+对于Sylow-p子群恰为order=p的子群时，每个Sylow-p子群会对应p-1个阶为p的元素，且Sylow-p子群两两只会在identity处相交，因此，Sylow群越多（<a data-tooltip-position="top" aria-label="4.5 Sylow's theorem > ^b56ad8" data-href="4.5 Sylow's theorem#^b56ad8" href="./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/04-group-action/4.5-sylow's-theorem.html#^b56ad8" class="internal-link" target="_self" rel="noopener nofollow">corollary 20</a>告诉我们，Sylow-p子群唯一等价于该Sylow-p子群normal），可以被计数的元素就越多，也许会超出群元素个数导出矛盾，这可以反推出normal性质 proposition
+如果是的一个Sylow-p子群，则 这是明显的，因为恰好是以共轭为group action的时候，能够到达的的群的个数，即Sylow-p子群的个数 Sylow定理可以用来探索群的结构 Prob 54
+Prove the following classification: if is a finite group of order where the 's are distinct primes such that does not divide for all and , then is cyclic. Proof
+首先，若是abelian的，我们只需考虑满足阶为，由交换性，的阶数在和的阶数的最大公因数和最小公倍数之间,考虑乘到即可，为该元素为生成元构成的循环群。
+若非abelian，由引理知是非simple的，则存在的非平凡子群是normal的，考虑作用在群上(conjugacy)，则的子群同构于，因此的某个大于一的因数整除 ，这与命题矛盾，因此该请况不成立，证毕
+]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/04-group-action/4.5-sylow's-theorem.html</link><guid isPermaLink="false">math/abstract algebra/group theory/04 group action/4.5 Sylow's theorem.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Thu, 04 Sep 2025 08:54:34 GMT</pubDate></item><item><title><![CDATA[callout_selector]]></title><description><![CDATA[&lt;%*
+// 定义callout选项数组 - 添加一个Proof类型
+let calloutOptions = [
+{ display: "📝 Note (笔记)", value: "note" },
+{ display: "🔮 Abstract (摘要)", value: "abstract" },
+{ display: "ℹ️ Info (信息)", value: "info" },
+{ display: "💡 Tip (提示)", value: "tip" },
+{ display: "✅ Success (成功)", value: "success" },
+{ display: "❓ Question (问题)", value: "question" },
+{ display: "⚠️ Warning (警告)", value: "warning" },
+{ display: "❌ Failure (失败)", value: "failure" },
+{ display: "🚨 Danger (危险)", value: "danger" },
+{ display: "🐛 Bug (虫害)", value: "bug" },
+{ display: "📖 Example (示例)", value: "example" },
+{ display: "💬 Quote (引用)", value: "quote" },
+{ display: "🧮 Proof (证明)", value: "proof" } // 新增证明类型
+];// 提取display和value数组
+let displayOptions = calloutOptions.map(option =&gt; option.display);
+let valueOptions = calloutOptions.map(option =&gt; option.value);// 使用suggester让用户选择callout类型
+let chosenIndex = await tp.system.suggester(displayOptions, valueOptions, false, "请选择要插入的 Callout 类型");if (chosenIndex !== undefined) {
+let calloutContent;// 只有proof类型添加折叠语法"-"
+if (chosenIndex === "proof") { calloutContent = `&gt; [!${chosenIndex}]-\n&gt; `;
+} else { calloutContent = `&gt; [!${chosenIndex}]\n&gt; `;
+} // 添加光标位置
+calloutContent += tp.file.cursor(); tR += calloutContent;
+}
+%&gt;]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/template/callout_selector.html</link><guid isPermaLink="false">template/callout_selector.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Thu, 04 Sep 2025 08:33:04 GMT</pubDate></item><item><title><![CDATA[index]]></title><description><![CDATA[<a data-href="4.5 Sylow's theorem" href="./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/4.5-sylow's-theorem.html" class="internal-link" target="_self" rel="noopener nofollow">4.5 Sylow's theorem</a>]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/index.html</link><guid isPermaLink="false">index.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 16:35:44 GMT</pubDate></item><item><title><![CDATA[4.5 Sylow's theorem]]></title><description><![CDATA[Theorem 18 (Sylow's Theorem)<a rel="noopener nofollow" class="external-link is-unresolved" href="" target="_self"></a>
+Let be a group of order , where is a prime not dividing .
+(1) Sylow -subgroups of exist, i.e., .
+(2) If is a Sylow -subgroup of and is any -subgroup of , then there exists such that , i.e., is contained in some conjugate of . In particular, any two Sylow -subgroups of are conjugate in .
+(3) The number of Sylow -subgroups of is of the form , i.e., . Further, is the index in of the normalizer for any Sylow -subgroup , hence . 考虑在里面可由共轭到达的所有群，这些群的集合记为 考虑在该群下的作用（conjugation），把S分成了若干共轭类
+不妨设的一个代表元恰好是，则
+如果，意味着 ，最后与矛盾. 运用数学归纳法，如果的中心被p整除，考虑陪集即可，反之，如果不被p整除，我们能找到一个conjugacy class，个数大于一且不被整除，意味着找到了一个比小且p的幂次相同的群，证毕
+把取成某个用上面的步骤即可
+Corollary 20.
+Let be a Sylow -subgroup of . Then the following are equivalent: is the unique Sylow -subgroup of , i.e., . is normal in . is characteristic in .
+All subgroups generated by elements of -power order are -groups, i.e., if is any subset of such that is a power of for all , then is a -group. Sylow定理可以与素数阶元素的计数结合使用来产生正规子群。<br>
+每个Sylow-p群会对应p-1个阶为p的元素，且Sylow-p子群两两只会在identity处相交，因此，Sylow群越多（<a data-tooltip-position="top" aria-label="4.5 Sylow's theorem > ^b56ad8" data-href="4.5 Sylow's theorem#^b56ad8" href="./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/4.5-sylow's-theorem.html#^b56ad8" class="internal-link" target="_self" rel="noopener nofollow">corollary 20</a>告诉我们，Sylow-p子群唯一等价于该Sylow-p子群normal），可以被计数的元素就越多，也许会超出群元素个数导出矛盾，这可以反推normal性质 proposition
+如果是的一个Sylow-p子群，则 这是明显的，因为恰好是以共轭为group action的时候，能够到达的的群的个数，即Sylow-p子群的个数 Sylow定理可以用来探索群的结构<br>
+<a data-href="Markdown" href="./https://hhhhhyx142857.github.io/Obsidian/markdown-cheatingsheet/markdown.html" class="internal-link" target="_self" rel="noopener nofollow">Markdown</a> ]]></description><link>./https://hhhhhyx142857.github.io/Obsidian/math/abstract-algebra/group-theory/4.5-sylow's-theorem.html</link><guid isPermaLink="false">math/abstract algebra/group theory/4.5 Sylow's theorem.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 16:32:32 GMT</pubDate></item><item><title><![CDATA[basic math learning]]></title><description><![CDATA[&lt;%* tR += "---" %&gt;
+tags:
+create_time: &lt;% tp.file.creation_date("YYYY-MM-DD HH:mm") %&gt;
+last_modify: &lt;% tp.file.last_modified_date("YYYY-MM-DD HH:mm") %&gt;]]></description><link>./https://hhhhhyx142857.github.io/obsidian/template/basic-math-learning.html</link><guid isPermaLink="false">template/basic math learning.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 06:53:25 GMT</pubDate></item><item><title><![CDATA[Rewrite as tweet thread]]></title><description><![CDATA[Convert {} into a Twitter thread following these rules:
+1. Each tweet must be under 240 characters
+2. Start with "THREAD START" on its own line
+3. Separate tweets with ""
+4. End with "THREAD END" on its own line
+5. Make content engaging and clear
+Return only the formatted thread.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/rewrite-as-tweet-thread.html</link><guid isPermaLink="false">copilot-custom-prompts/Rewrite as tweet thread.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Rewrite as tweet]]></title><description><![CDATA[Rewrite {} as a single tweet with these requirements:
+1. Maximum 280 characters
+2. Use concise, impactful language
+3. Maintain the core message
+Return only the tweet text.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/rewrite-as-tweet.html</link><guid isPermaLink="false">copilot-custom-prompts/Rewrite as tweet.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Remove URLs]]></title><description><![CDATA[Remove all URLs from {}. Preserve all other content and formatting. URLs may be in various formats (http, https, www). Return only the text with URLs removed.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/remove-urls.html</link><guid isPermaLink="false">copilot-custom-prompts/Remove URLs.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Generate glossary]]></title><description><![CDATA[Create a glossary of important terms, concepts, and phrases from {}. Format each entry as "Term: Definition". Sort entries alphabetically. Return only the glossary.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/generate-glossary.html</link><guid isPermaLink="false">copilot-custom-prompts/Generate glossary.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Generate table of contents]]></title><description><![CDATA[Generate a hierarchical table of contents for {}. Use appropriate heading levels (H1, H2, H3, etc.). Include page numbers if present. Return only the table of contents.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/generate-table-of-contents.html</link><guid isPermaLink="false">copilot-custom-prompts/Generate table of contents.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Make longer]]></title><description><![CDATA[Expand {} to twice its length by:
+1. Adding relevant details and examples
+2. Elaborating on key points
+3. Maintaining the original tone and style
+Return only the expanded text.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/make-longer.html</link><guid isPermaLink="false">copilot-custom-prompts/Make longer.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Make shorter]]></title><description><![CDATA[Reduce {} to half its length while preserving these elements:
+1. Main ideas and key points
+2. Essential details
+3. Original tone and style
+Return only the shortened text.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/make-shorter.html</link><guid isPermaLink="false">copilot-custom-prompts/Make shorter.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Emojify]]></title><description><![CDATA[Add relevant emojis to enhance {}. Follow these rules:
+1. Insert emojis at natural breaks in the text
+2. Never place two emojis next to each other
+3. Keep all original text unchanged
+4. Choose emojis that match the context and tone
+Return only the emojified text.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/emojify.html</link><guid isPermaLink="false">copilot-custom-prompts/Emojify.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Explain like I am 5]]></title><description><![CDATA[Explain {} in simple terms that a 5-year-old would understand:
+1. Use basic vocabulary
+2. Include simple analogies
+3. Break down complex concepts
+Return only the simplified explanation.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/explain-like-i-am-5.html</link><guid isPermaLink="false">copilot-custom-prompts/Explain like I am 5.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Simplify]]></title><description><![CDATA[Simplify {} to a 6th-grade reading level (ages 11-12). Use simple sentences, common words, and clear explanations. Maintain the original key concepts. Return only the simplified text.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/simplify.html</link><guid isPermaLink="false">copilot-custom-prompts/Simplify.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Summarize]]></title><description><![CDATA[Create a bullet-point summary of {}. Each bullet point should capture a key point. Return only the bullet-point summary.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/summarize.html</link><guid isPermaLink="false">copilot-custom-prompts/Summarize.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Translate to Chinese]]></title><description><![CDATA[Translate {} into Chinese:
+1. Preserve the meaning and tone
+2. Maintain appropriate cultural context
+3. Keep formatting and structure
+Return only the translated text.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/translate-to-chinese.html</link><guid isPermaLink="false">copilot-custom-prompts/Translate to Chinese.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[Fix grammar and spelling]]></title><description><![CDATA[Fix the grammar and spelling of {}. Preserve all formatting, line breaks, and special characters. Do not add or remove any content. Return only the corrected text.]]></description><link>./https://hhhhhyx142857.github.io/obsidian/copilot-custom-prompts/fix-grammar-and-spelling.html</link><guid isPermaLink="false">copilot-custom-prompts/Fix grammar and spelling.md</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Sun, 31 Aug 2025 04:51:01 GMT</pubDate></item><item><title><![CDATA[[Gerald_B._Folland]_Real_Analysis__Modern_Techniq]]></title><link>./https://hhhhhyx142857.github.io/obsidian/study/[gerald_b._folland]_real_analysis__modern_techniq.html</link><guid isPermaLink="false">study/[Gerald_B._Folland]_Real_Analysis__Modern_Techniq.pdf</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Thu, 03 Jul 2025 12:28:22 GMT</pubDate></item><item><title><![CDATA[Schaums Outline of General Topology (Seymour Lipschutz) (Z-Library)]]></title><link>./https://hhhhhyx142857.github.io/obsidian/study/schaums-outline-of-general-topology-(seymour-lipschutz)-(z-library).html</link><guid isPermaLink="false">study/Schaums Outline of General Topology (Seymour Lipschutz) (Z-Library).pdf</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Tue, 01 Jul 2025 08:09:58 GMT</pubDate></item><item><title><![CDATA[Abstract Algebra Third Edition (David S. Dummit, Richard M. Foote) (Z-Library)]]></title><link>./https://hhhhhyx142857.github.io/obsidian/study/abstract-algebra-third-edition-(david-s.-dummit,-richard-m.-foote)-(z-library).html</link><guid isPermaLink="false">study/Abstract Algebra Third Edition (David S. Dummit, Richard M. Foote) (Z-Library).pdf</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Tue, 01 Jul 2025 07:54:25 GMT</pubDate></item><item><title><![CDATA[An Introductory Course in Lebesgue Spaces (CMS Books in -- Rene Erlin Castillo, Humberto Rafeiro (auth_) -- CMS Books in Mathematics, CMS Books in -- 9783319300320 -- c69b312020b934b109250706a86f3a86 -- Anna’s Arc]]></title><link>./https://hhhhhyx142857.github.io/obsidian/study/an-introductory-course-in-lebesgue-spaces-(cms-books-in-rene-erlin-castillo,-humberto-rafeiro-(auth_)-cms-books-in-mathematics,-cms-books-in-9783319300320-c69b312020b934b109250706a86f3a86-anna’s-arc.html</link><guid isPermaLink="false">study/An Introductory Course in Lebesgue Spaces (CMS Books in -- Rene Erlin Castillo, Humberto Rafeiro (auth_) -- CMS Books in Mathematics, CMS Books in -- 9783319300320 -- c69b312020b934b109250706a86f3a86 -- Anna’s Arc.pdf</guid><dc:creator><![CDATA[hyx]]></dc:creator><pubDate>Wed, 05 Mar 2025 12:42:29 GMT</pubDate></item></channel></rss>
